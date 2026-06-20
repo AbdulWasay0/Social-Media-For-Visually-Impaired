@@ -1,0 +1,17 @@
+{
+  "name": "Accessible Instagram Clone",
+  "short_name": "AccessGram",
+  "description": "Instagram-style social app prototype with voice guidance and screen reader support.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
